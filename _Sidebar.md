@@ -1,6 +1,6 @@
 + ## Development
     + ### Markdown
-        + #### [Grammer](Markdown-Grammer.md)
+        + #### [Grammer](Markdown-Grammer)
 + ## Tools
     + ### Github
-        + #### [Website](Github-Website.md)
+        + #### [Website](Github-Website)
